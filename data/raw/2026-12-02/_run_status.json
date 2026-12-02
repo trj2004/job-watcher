@@ -1,0 +1,73 @@
+{
+  "run_time": "2026-12-02T11:03:23.072236Z",
+  "sources": {
+    "Texas Capital Bank": {
+      "ok": true,
+      "count": 112
+    },
+    "Frost Bank": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://frostbank.wd5.myworkdayjobs.com/wday/cxs/frostbank/External/jobs"
+    },
+    "Ares Management": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aresmgmt.wd1.myworkdayjobs.com/wday/cxs/aresmgmt/External/jobs"
+    },
+    "Bain Capital": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baincapital.wd1.myworkdayjobs.com/wday/cxs/baincapital/External_Public/jobs"
+    },
+    "Blackstone": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs"
+    },
+    "JLL": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+    },
+    "State Street": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+    },
+    "Capital One": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs"
+    },
+    "LPL Financial": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/External/jobs"
+    },
+    "JPMorgan Chase": {
+      "ok": true,
+      "count": 4000
+    },
+    "Newmark": {
+      "ok": true,
+      "count": 212
+    },
+    "Edward Jones": {
+      "ok": true,
+      "count": 10
+    },
+    "Morgan Stanley": {
+      "ok": true,
+      "count": 400
+    },
+    "Climate First Bank": {
+      "ok": true,
+      "count": 27
+    },
+    "Invesco": {
+      "ok": true,
+      "count": 198
+    }
+  }
+}

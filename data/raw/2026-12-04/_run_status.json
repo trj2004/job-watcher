@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-04T00:52:45.262617Z",
+  "run_time": "2026-12-04T21:04:00.210928Z",
   "sources": {
     "Texas Capital Bank": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "Frost Bank": {
       "ok": true,
-      "count": 179
+      "count": 181
     },
     "Ares Management": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "Blackstone": {
       "ok": true,
-      "count": 136
+      "count": 138
     },
     "JLL": {
       "ok": true,
@@ -27,15 +27,16 @@
     },
     "State Street": {
       "ok": true,
-      "count": 947
+      "count": 934
     },
     "Capital One": {
-      "ok": true,
-      "count": 1600
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs"
     },
     "LPL Financial": {
       "ok": true,
-      "count": 331
+      "count": 332
     },
     "JPMorgan Chase": {
       "ok": true,
@@ -43,7 +44,7 @@
     },
     "Newmark": {
       "ok": true,
-      "count": 207
+      "count": 205
     },
     "Edward Jones": {
       "ok": true,

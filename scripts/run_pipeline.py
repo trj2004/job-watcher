@@ -7,6 +7,7 @@ import json
 import os
 import shutil
 import sys
+import time
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -28,6 +29,18 @@ REQUEST_HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
+RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
+MAX_REQUEST_ATTEMPTS = 4
+
+
+def _retry_delay(response: requests.Response | None, attempt: int) -> float:
+    """Return a bounded delay, respecting a server-provided Retry-After value."""
+    retry_after = response.headers.get("Retry-After", "") if response is not None else ""
+    try:
+        return min(60.0, max(1.0, float(retry_after)))
+    except (TypeError, ValueError):
+        return min(60.0, 2.0 ** (attempt + 1))
+
 
 def utc_now() -> datetime:
     return datetime.now(UTC)
@@ -35,9 +48,26 @@ def utc_now() -> datetime:
 
 def _request_json(method: str, url: str, **kwargs: Any) -> Any:
     headers = {**REQUEST_HEADERS, **kwargs.pop("headers", {})}
-    response = requests.request(method, url, headers=headers, timeout=45, **kwargs)
-    response.raise_for_status()
-    return response.json()
+    for attempt in range(MAX_REQUEST_ATTEMPTS):
+        try:
+            response = requests.request(method, url, headers=headers, timeout=45, **kwargs)
+            response.raise_for_status()
+            return response.json()
+        except requests.HTTPError as error:
+            response = error.response
+            status = response.status_code if response is not None else None
+            retryable = status in RETRYABLE_STATUS_CODES
+            if not retryable or attempt == MAX_REQUEST_ATTEMPTS - 1:
+                raise
+            delay = _retry_delay(response, attempt)
+            print(f"Retrying {method} {url} after HTTP {status} in {delay:.1f}s")
+            time.sleep(delay)
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == MAX_REQUEST_ATTEMPTS - 1:
+                raise
+            delay = _retry_delay(None, attempt)
+            print(f"Retrying {method} {url} after a network timeout in {delay:.1f}s")
+            time.sleep(delay)
 
 
 def _workday_payload(source: dict[str, Any]) -> dict[str, Any]:
@@ -63,7 +93,8 @@ def _workday_payload(source: dict[str, Any]) -> dict[str, Any]:
         except requests.HTTPError as error:
             # Some Workday tenants cap a page at 20 even when a larger limit is
             # accepted by other tenants. Retry the first failed page safely.
-            if limit <= 20:
+            status = error.response.status_code if error.response is not None else None
+            if limit <= 20 or status not in {400, 413, 422}:
                 raise
             limit = 20
             payload["limit"] = limit

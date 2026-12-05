@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-04T21:04:00.210928Z",
+  "run_time": "2026-12-05T20:45:48.148016Z",
   "first_run_date": "2026-11-15",
-  "days_with_success": 18,
-  "open": 10001,
-  "new_today": 1187,
-  "removed_today": 1405,
+  "days_with_success": 19,
+  "open": 10010,
+  "new_today": 88,
+  "removed_today": 96,
   "sources": [
     {
       "name": "Texas Capital Bank",
@@ -14,12 +14,12 @@
     {
       "name": "Frost Bank",
       "ok": true,
-      "count": 181
+      "count": 183
     },
     {
       "name": "Ares Management",
       "ok": true,
-      "count": 230
+      "count": 231
     },
     {
       "name": "Bain Capital",
@@ -33,23 +33,23 @@
     },
     {
       "name": "JLL",
-      "ok": true,
-      "count": 1600
+      "ok": false,
+      "count": 0
     },
     {
       "name": "State Street",
-      "ok": true,
-      "count": 934
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Capital One",
-      "ok": false,
+      "ok": true,
       "count": 1600
     },
     {
       "name": "LPL Financial",
       "ok": true,
-      "count": 332
+      "count": 333
     },
     {
       "name": "JPMorgan Chase",
@@ -59,7 +59,7 @@
     {
       "name": "Newmark",
       "ok": true,
-      "count": 205
+      "count": 209
     },
     {
       "name": "Edward Jones",
@@ -69,7 +69,7 @@
     {
       "name": "Morgan Stanley",
       "ok": true,
-      "count": 399
+      "count": 400
     },
     {
       "name": "Climate First Bank",
@@ -78,8 +78,8 @@
     },
     {
       "name": "Invesco",
-      "ok": true,
-      "count": 202
+      "ok": false,
+      "count": 0
     }
   ],
   "demo": false

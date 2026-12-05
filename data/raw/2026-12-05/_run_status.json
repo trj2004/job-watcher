@@ -1,0 +1,68 @@
+{
+  "run_time": "2026-12-05T20:45:48.148016Z",
+  "sources": {
+    "Texas Capital Bank": {
+      "ok": true,
+      "count": 109
+    },
+    "Frost Bank": {
+      "ok": true,
+      "count": 183
+    },
+    "Ares Management": {
+      "ok": true,
+      "count": 231
+    },
+    "Bain Capital": {
+      "ok": true,
+      "count": 33
+    },
+    "Blackstone": {
+      "ok": true,
+      "count": 138
+    },
+    "JLL": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+    },
+    "State Street": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+    },
+    "Capital One": {
+      "ok": true,
+      "count": 1600
+    },
+    "LPL Financial": {
+      "ok": true,
+      "count": 333
+    },
+    "JPMorgan Chase": {
+      "ok": true,
+      "count": 4000
+    },
+    "Newmark": {
+      "ok": true,
+      "count": 209
+    },
+    "Edward Jones": {
+      "ok": true,
+      "count": 10
+    },
+    "Morgan Stanley": {
+      "ok": true,
+      "count": 400
+    },
+    "Climate First Bank": {
+      "ok": true,
+      "count": 28
+    },
+    "Invesco": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs"
+    }
+  }
+}

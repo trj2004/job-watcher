@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T20:45:48.148016Z",
+  "run_time": "2026-12-06T20:47:28.360016Z",
   "first_run_date": "2026-11-15",
-  "days_with_success": 19,
-  "open": 10010,
-  "new_today": 88,
-  "removed_today": 96,
+  "days_with_success": 20,
+  "open": 9996,
+  "new_today": 7,
+  "removed_today": 34,
   "sources": [
     {
       "name": "Texas Capital Bank",
@@ -23,13 +23,13 @@
     },
     {
       "name": "Bain Capital",
-      "ok": true,
-      "count": 33
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Blackstone",
       "ok": true,
-      "count": 138
+      "count": 139
     },
     {
       "name": "JLL",
@@ -38,8 +38,8 @@
     },
     {
       "name": "State Street",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 918
     },
     {
       "name": "Capital One",
@@ -78,8 +78,8 @@
     },
     {
       "name": "Invesco",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 203
     }
   ],
   "demo": false

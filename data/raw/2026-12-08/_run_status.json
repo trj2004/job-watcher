@@ -1,17 +1,17 @@
 {
-  "run_time": "2026-12-08T02:25:24.823126Z",
+  "run_time": "2026-12-08T23:40:37.671958Z",
   "sources": {
     "Texas Capital Bank": {
       "ok": true,
-      "count": 112
+      "count": 110
     },
     "Frost Bank": {
       "ok": true,
-      "count": 186
+      "count": 189
     },
     "Ares Management": {
       "ok": true,
-      "count": 229
+      "count": 230
     },
     "Bain Capital": {
       "ok": true,
@@ -19,15 +19,17 @@
     },
     "Blackstone": {
       "ok": true,
-      "count": 139
+      "count": 138
     },
     "JLL": {
-      "ok": true,
-      "count": 1600
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
     },
     "State Street": {
-      "ok": true,
-      "count": 914
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
     },
     "Capital One": {
       "ok": true,
@@ -35,7 +37,7 @@
     },
     "LPL Financial": {
       "ok": true,
-      "count": 333
+      "count": 330
     },
     "JPMorgan Chase": {
       "ok": true,
@@ -43,7 +45,7 @@
     },
     "Newmark": {
       "ok": true,
-      "count": 209
+      "count": 207
     },
     "Edward Jones": {
       "ok": true,
@@ -59,7 +61,7 @@
     },
     "Invesco": {
       "ok": true,
-      "count": 202
+      "count": 200
     }
   }
 }

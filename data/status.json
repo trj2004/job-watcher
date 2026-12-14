@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-13T04:46:36.735958Z",
+  "run_time": "2026-12-14T03:54:53.305361Z",
   "first_run_date": "2026-11-15",
-  "days_with_success": 25,
-  "open": 9964,
-  "new_today": 134,
-  "removed_today": 225,
+  "days_with_success": 26,
+  "open": 9966,
+  "new_today": 29,
+  "removed_today": 68,
   "sources": [
     {
       "name": "Texas Capital Bank",
@@ -19,7 +19,7 @@
     {
       "name": "Ares Management",
       "ok": true,
-      "count": 231
+      "count": 230
     },
     {
       "name": "Bain Capital",
@@ -39,7 +39,7 @@
     {
       "name": "State Street",
       "ok": true,
-      "count": 893
+      "count": 885
     },
     {
       "name": "Capital One",
@@ -69,7 +69,7 @@
     {
       "name": "Morgan Stanley",
       "ok": true,
-      "count": 390
+      "count": 400
     },
     {
       "name": "Climate First Bank",
@@ -79,7 +79,7 @@
     {
       "name": "Invesco",
       "ok": true,
-      "count": 207
+      "count": 208
     }
   ],
   "demo": false

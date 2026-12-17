@@ -1,0 +1,66 @@
+{
+  "run_time": "2026-12-17T17:59:10.932203Z",
+  "sources": {
+    "Texas Capital Bank": {
+      "ok": true,
+      "count": 109
+    },
+    "Frost Bank": {
+      "ok": true,
+      "count": 176
+    },
+    "Ares Management": {
+      "ok": true,
+      "count": 230
+    },
+    "Bain Capital": {
+      "ok": true,
+      "count": 28
+    },
+    "Blackstone": {
+      "ok": true,
+      "count": 139
+    },
+    "JLL": {
+      "ok": true,
+      "count": 1600
+    },
+    "State Street": {
+      "ok": true,
+      "count": 957
+    },
+    "Capital One": {
+      "ok": true,
+      "count": 1600
+    },
+    "LPL Financial": {
+      "ok": true,
+      "count": 336
+    },
+    "JPMorgan Chase": {
+      "ok": false,
+      "count": 0,
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    "Newmark": {
+      "ok": true,
+      "count": 99
+    },
+    "Edward Jones": {
+      "ok": true,
+      "count": 10
+    },
+    "Morgan Stanley": {
+      "ok": true,
+      "count": 400
+    },
+    "Climate First Bank": {
+      "ok": true,
+      "count": 32
+    },
+    "Invesco": {
+      "ok": true,
+      "count": 209
+    }
+  }
+}

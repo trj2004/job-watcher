@@ -1,0 +1,67 @@
+{
+  "run_time": "2026-12-18T17:47:05.689553Z",
+  "sources": {
+    "Texas Capital Bank": {
+      "ok": true,
+      "count": 108
+    },
+    "Frost Bank": {
+      "ok": true,
+      "count": 167
+    },
+    "Ares Management": {
+      "ok": true,
+      "count": 228
+    },
+    "Bain Capital": {
+      "ok": true,
+      "count": 28
+    },
+    "Blackstone": {
+      "ok": true,
+      "count": 136
+    },
+    "JLL": {
+      "ok": true,
+      "count": 1600
+    },
+    "State Street": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+    },
+    "Capital One": {
+      "ok": true,
+      "count": 1600
+    },
+    "LPL Financial": {
+      "ok": true,
+      "count": 330
+    },
+    "JPMorgan Chase": {
+      "ok": false,
+      "count": 0,
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    "Newmark": {
+      "ok": true,
+      "count": 99
+    },
+    "Edward Jones": {
+      "ok": true,
+      "count": 10
+    },
+    "Morgan Stanley": {
+      "ok": true,
+      "count": 400
+    },
+    "Climate First Bank": {
+      "ok": true,
+      "count": 33
+    },
+    "Invesco": {
+      "ok": true,
+      "count": 212
+    }
+  }
+}

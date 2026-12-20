@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-19T17:13:36.137756Z",
+  "run_time": "2026-12-20T17:26:26.568320Z",
   "first_run_date": "2026-11-15",
-  "days_with_success": 31,
-  "open": 9910,
-  "new_today": 581,
-  "removed_today": 666,
+  "days_with_success": 32,
+  "open": 9868,
+  "new_today": 92,
+  "removed_today": 193,
   "sources": [
     {
       "name": "Texas Capital Bank",
@@ -28,18 +28,18 @@
     },
     {
       "name": "Blackstone",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 134
     },
     {
       "name": "JLL",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1600
     },
     {
       "name": "State Street",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 914
     },
     {
       "name": "Capital One",
@@ -69,7 +69,7 @@
     {
       "name": "Morgan Stanley",
       "ok": true,
-      "count": 400
+      "count": 399
     },
     {
       "name": "Climate First Bank",

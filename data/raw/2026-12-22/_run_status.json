@@ -1,0 +1,66 @@
+{
+  "run_time": "2026-12-22T19:31:09.770890Z",
+  "sources": {
+    "Texas Capital Bank": {
+      "ok": true,
+      "count": 98
+    },
+    "Frost Bank": {
+      "ok": true,
+      "count": 166
+    },
+    "Ares Management": {
+      "ok": true,
+      "count": 227
+    },
+    "Bain Capital": {
+      "ok": true,
+      "count": 27
+    },
+    "Blackstone": {
+      "ok": true,
+      "count": 133
+    },
+    "JLL": {
+      "ok": true,
+      "count": 1600
+    },
+    "State Street": {
+      "ok": true,
+      "count": 922
+    },
+    "Capital One": {
+      "ok": true,
+      "count": 1600
+    },
+    "LPL Financial": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/External/jobs"
+    },
+    "JPMorgan Chase": {
+      "ok": true,
+      "count": 4000
+    },
+    "Newmark": {
+      "ok": true,
+      "count": 192
+    },
+    "Edward Jones": {
+      "ok": true,
+      "count": 10
+    },
+    "Morgan Stanley": {
+      "ok": true,
+      "count": 400
+    },
+    "Climate First Bank": {
+      "ok": true,
+      "count": 33
+    },
+    "Invesco": {
+      "ok": true,
+      "count": 213
+    }
+  }
+}

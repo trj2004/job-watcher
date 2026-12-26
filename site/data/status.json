@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-25T18:54:23.983183Z",
+  "run_time": "2026-12-26T17:47:18.470037Z",
   "first_run_date": "2026-11-15",
-  "days_with_success": 37,
+  "days_with_success": 38,
   "open": 9948,
-  "new_today": 254,
-  "removed_today": 353,
+  "new_today": 0,
+  "removed_today": 5,
   "sources": [
     {
       "name": "Texas Capital Bank",
@@ -13,8 +13,8 @@
     },
     {
       "name": "Frost Bank",
-      "ok": true,
-      "count": 171
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Ares Management",
@@ -28,18 +28,18 @@
     },
     {
       "name": "Blackstone",
-      "ok": true,
-      "count": 135
+      "ok": false,
+      "count": 0
     },
     {
       "name": "JLL",
-      "ok": true,
-      "count": 1600
+      "ok": false,
+      "count": 0
     },
     {
       "name": "State Street",
-      "ok": true,
-      "count": 902
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Capital One",
@@ -48,8 +48,8 @@
     },
     {
       "name": "LPL Financial",
-      "ok": true,
-      "count": 337
+      "ok": false,
+      "count": 0
     },
     {
       "name": "JPMorgan Chase",
@@ -78,8 +78,8 @@
     },
     {
       "name": "Invesco",
-      "ok": true,
-      "count": 214
+      "ok": false,
+      "count": 0
     }
   ],
   "demo": false
